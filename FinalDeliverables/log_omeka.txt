@@ -1,0 +1,3 @@
+---LOG---
+wrote collection_items_data_omekaimport.csv with 40 items
+errors: 0
